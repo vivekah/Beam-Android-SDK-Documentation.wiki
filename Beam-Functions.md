@@ -111,7 +111,7 @@ beam.deleteUser(userId, hardDelete, {
 ```
 
 ### Nonprofit
-This is a decoupled nonprofit picker dialog with transactions (transactions are made as soon as a user selects a nonprofit) or none, usually used when wanting to have more control over when the dialog shows for a 1st time new user. Use this to allow users to make an impact post checkout. For example, [the non custom usage of the Nonprofit widget](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#nonprofit-widget) automatically opens this dialog for users who have yet to make an impact (1st or new users) with Beam. This can be used instead.
+This is a decoupled nonprofit picker dialog with transactions (transactions are made as soon as a user selects a nonprofit) or none, usually used when wanting to have more control over when the dialog shows for a 1st time new user. Use this to allow users to make an impact post checkout. For example, [the non custom usage of the Nonprofit widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#nonprofit-widget) automatically opens this dialog for users who have yet to make an impact (1st or new users) with Beam. This can be used instead.
 * **showNonprofitDialog(view: View, beamNonprofitDialogRequest: BeamNonprofitDialogRequest, successAction: (Int) -> Unit, errorAction: (Throwable) -> Unit)** - This is a decoupled nonprofit picker dialog with transactions (transactions are made as soon as a user selects a nonprofit). Use this to allow users to make an impact post checkout.
     * View - This is the screens RootView.
     * BeamNonprofitDialogRequest - This is the data model needed to successfully call the dialog view. Requires the user's Beam UID, StoreId, and Cart total.
@@ -126,7 +126,7 @@ beam.showNonprofitDialog(contentView, BeamNonprofitDialogRequest(userId, "1", 8.
                     Timber.i("Unable to launch nonprofit dialog w/ transaction. Error: $it")
                 })
 ```
-* **showNonprofitDialogBeforeCheckout(view: View,  beamNonprofitDialogRequest: BeamNonprofitDialogBeforeCheckoutRequest, successAction: (Int) -> Unit, errorAction: (Throwable) -> Unit)** - This is a decoupled nonprofit picker dialog without transactions (transactions are NOT made as soon as a user selects a nonprofit, only after checking out with the [Nonprofit Widget]((https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#nonprofit-widget)). Use this to allow users to choose a Nonprofit before going into their cart.
+* **showNonprofitDialogBeforeCheckout(view: View,  beamNonprofitDialogRequest: BeamNonprofitDialogBeforeCheckoutRequest, successAction: (Int) -> Unit, errorAction: (Throwable) -> Unit)** - This is a decoupled nonprofit picker dialog without transactions (transactions are NOT made as soon as a user selects a nonprofit, only after checking out with the [Nonprofit Widget]((https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#nonprofit-widget)). Use this to allow users to choose a Nonprofit before going into their cart.
     * View - This is the screens RootView.
     * BeamNonprofitDialogBeforeCheckoutRequest - This is the data model needed to successfully call the dialog view. Requires the user's Beam UID, StoreId.
     * successAction - is a success callback that **DOES NOT return the transactionId** and can be configured with any function you'd like triggered when a success is returned.
@@ -141,8 +141,8 @@ beam.showNonprofitDialogBeforeCheckout(contentView, BeamNonprofitDialogBeforeChe
                 })
 ```
 ### Impact Dialog
-This is a decoupled Impact dialog, usually used when wanting control when to display the Impact dialog for a user. Instead of depending on the [Impact Widget](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#impact-widget), this can be used to display a user’s personal impact and community impact.
-* **showImpactDialog(view: View, beamImpactDialogRequest: BeamImpactDialogRequest, successAction: () -> Unit, errorAction: (Throwable) -> Unit)** - Call this to display a decoupled Impact dialog separate from the [Impact Widget](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#impact-widget)
+This is a decoupled Impact dialog, usually used when wanting control when to display the Impact dialog for a user. Instead of depending on the [Impact Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#impact-widget), this can be used to display a user’s personal impact and community impact.
+* **showImpactDialog(view: View, beamImpactDialogRequest: BeamImpactDialogRequest, successAction: () -> Unit, errorAction: (Throwable) -> Unit)** - Call this to display a decoupled Impact dialog separate from the [Impact Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#impact-widget)
     * View - This is the screens RootView.
     * BeamImpactDialogRequest - This is the data model needed to successfully call the dialog view. Requires the StoreId, optionally the Beam UID. **If the Beam UID is omitted, a user will be unable to view their personal progress.**
     * successAction - is a success callback that can be configured with any function you'd like triggered when a success is returned.
