@@ -79,7 +79,7 @@ beamNonprofitView.completeCheckout()
 
 **Examples of the Nonprofit Widget in various states based on match donation ability and customizations.** 
 
-(_Please Note: This Nonprofit Widget is an non custom widget and it can be customized but is a bit more limited. Here is more information on available attributes that can be altered for the [Nonprofit Widget](https://github.com/vivekah/beam_android_sdk/wiki/Widget-XML-Attributes#nonprofit-attributes-custom--non-custom)._)
+(_Please Note: This Nonprofit Widget is an non custom widget and it can be customized but is a bit more limited. Here is more information on available attributes that can be altered for the [Nonprofit Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Widget-XML-Attributes#nonprofit-attributes-custom--non-custom)._)
 
 [[https://user-images.githubusercontent.com/39916933/107083825-324ba000-67c4-11eb-9e5f-52de805477ae.jpg|width=200px]] [[https://user-images.githubusercontent.com/39916933/107081581-ee0ad080-67c0-11eb-8539-ef13327810e7.jpg|width=200px]]
 
@@ -152,7 +152,7 @@ beamImpactView.setImpactListener(callback)
 
 **Examples of the Impact Widget in various states based on stateless, statefulness, and customizations of the widget itself.**
 
-(_Please Note: The Impact Widget is an non custom widget and it can be customized but is a bit more limited. Here is more information on available attributes that can be altered for the [Impact Widget](https://github.com/vivekah/beam_android_sdk/wiki/Widget-XML-Attributes#impact-attributes-custom--non-custom)._)
+(_Please Note: The Impact Widget is an non custom widget and it can be customized but is a bit more limited. Here is more information on available attributes that can be altered for the [Impact Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Widget-XML-Attributes#impact-attributes-custom--non-custom)._)
 
 [[https://user-images.githubusercontent.com/39916933/107097276-98dbb880-67da-11eb-81d3-b587fbd9f4f1.jpg|width=200px]] [[https://user-images.githubusercontent.com/39916933/107097543-27503a00-67db-11eb-84c6-e6727c5a92f8.jpg|width=200px]] [[https://user-images.githubusercontent.com/39916933/107100082-4fdb3280-67e1-11eb-8b45-790af1380864.jpg|width=200px]]
 
@@ -171,7 +171,7 @@ So far, this guide has provided details on how to integrate _non_ custom Nonprof
 app:enable_custom_widget="true"
 ```
 
-2. Finally add any of the available [custom Nonprofit attributes](https://github.com/vivekah/beam_android_sdk/wiki/Widget-XML-Attributes#nonprofit-attributes-custom--non-custom), customize it to what works best for your app. For example, we decided we wanted to customize the Nonprofit widget's "Change" button's text color to our own app's theme color. See the example, below:
+2. Finally add any of the available [custom Nonprofit attributes](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Widget-XML-Attributes#nonprofit-attributes-custom--non-custom), customize it to what works best for your app. For example, we decided we wanted to customize the Nonprofit widget's "Change" button's text color to our own app's theme color. See the example, below:
 
 ```xml
 <com.beamimpact.beamsdk.widgets.BeamNonprofitWidget
@@ -205,7 +205,7 @@ app:enable_custom_widget="true"
 app:enable_custom_widget="true"
 ```
 
-2. Finally add any of the available [custom Impact attributes](https://github.com/vivekah/beam_android_sdk/wiki/Widget-XML-Attributes#impact-attributes-custom--non-custom), customize it to what works best for your app. For example, we decided we wanted to customize the Impact widget's "Stateless" background color and "Non-Stateless" background color to our own app's theme colors. See the example, below:
+2. Finally add any of the available [custom Impact attributes](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Widget-XML-Attributes#impact-attributes-custom--non-custom), customize it to what works best for your app. For example, we decided we wanted to customize the Impact widget's "Stateless" background color and "Non-Stateless" background color to our own app's theme colors. See the example, below:
 
 ```xml
 
