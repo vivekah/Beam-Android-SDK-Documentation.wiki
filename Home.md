@@ -35,7 +35,7 @@ dependencies {
 	}
 ```
 
-2. Initialize the [Beam SDK Builder function](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Functions#beammanagerbuilder) in your Application class, this is necessary to set up the SDK as soon as possible.
+2. Initialize the [Beam SDK Builder function](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Functions#beammanagerbuilder) in your Application class, this is necessary to set up the SDK as soon as possible.
 
 ```kotlin
  BeamManager.Builder()
@@ -77,7 +77,7 @@ val email = "stephenhawking@gmail.com"
         }
 ```
 
-5. Add the [Nonprofit Widget](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#nonprofit-widget) to your view's xml file. (This step introduces our Nonprofit Widget - Skip to the end, if this widget has been integrated successfully already)
+5. Add the [Nonprofit Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#nonprofit-widget) to your view's xml file. (This step introduces our Nonprofit Widget - Skip to the end, if this widget has been integrated successfully already)
 
 ```xml
 <com.beamimpact.beamsdk.widgets.BeamNonprofitWidget
@@ -144,7 +144,7 @@ beamNonprofitView.updateCart(cartTotal: Double)
 ```kotlin
 beamNonprofitView.completeCheckout()
 ```
-11. Add the [Impact Widget](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#impact-widget) to your desired view's xml. (This step introduces our Impact Widget - Skip to the end, if this widget has been integrated successfully already)
+11. Add the [Impact Widget](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#impact-widget) to your desired view's xml. (This step introduces our Impact Widget - Skip to the end, if this widget has been integrated successfully already)
 
 ```xml
 
@@ -195,4 +195,4 @@ val callback = object : BeamImpactWidget.OnImpactListener {
 beamImpactView.setImpactListener(callback)
 ```
 
-For a more comprehensive look at the Beam Android SDK, take a look at our [Beam Widgets](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Widgets#beam-widgets), [Beam Functions](https://github.com/vivekah/beam_android_sdk/wiki/Beam-Functions#beam-functions), and [Use Cases](https://github.com/vivekah/beam_android_sdk/wiki/Use-Cases#use-cases).
+For a more comprehensive look at the Beam Android SDK, take a look at our [Beam Widgets](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Widgets#beam-widgets), [Beam Functions](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Beam-Functions#beam-functions), and [Use Cases](https://github.com/vivekah/Beam-Android-SDK-Documentation/wiki/Use-Cases#use-cases).
